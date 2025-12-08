@@ -1,37 +1,37 @@
-// 1. Saudação baseada no horário
-function updateGreeting() {
-    const greetingElement = document.getElementById('greeting');
-    const hours = new Date().getHours();
-    let message = 'Olá,';
+// 1. Saudação Automática baseada na hora
+function carregarSaudacao() {
+    const elementoSaudacao = document.getElementById('saudacao');
+    const hora = new Date().getHours();
+    let texto = 'Olá,';
 
-    if (hours >= 5 && hours < 12) {
-        message = 'Bom dia,';
-    } else if (hours >= 12 && hours < 18) {
-        message = 'Boa tarde,';
+    if (hora >= 5 && hora < 12) {
+        texto = 'Bom dia,';
+    } else if (hora >= 12 && hora < 18) {
+        texto = 'Boa tarde,';
     } else {
-        message = 'Boa noite,';
+        texto = 'Boa noite,';
     }
 
-    greetingElement.innerText = message;
+    elementoSaudacao.innerText = texto;
 }
 
-// Executa a função ao carregar a página
-updateGreeting();
+// Chama a função assim que a página carrega
+carregarSaudacao();
 
 
-// 2. Alternância de Tema (Dark Mode)
-const themeBtn = document.getElementById('theme-toggle');
+// 2. Alternar Tema (Claro / Escuro)
+const botaoTema = document.getElementById('theme-toggle');
 const body = document.body;
-const icon = themeBtn.querySelector('.material-icons');
+const icone = botaoTema.querySelector('span');
 
-themeBtn.addEventListener('click', () => {
-    // Alterna a classe 'dark-mode' no body
+botaoTema.addEventListener('click', () => {
+    // Adiciona ou remove a classe 'dark-mode'
     body.classList.toggle('dark-mode');
 
-    // Troca o ícone
+    // Troca o ícone do botão
     if (body.classList.contains('dark-mode')) {
-        icon.textContent = 'light_mode'; // Sol
+        icone.innerText = 'light_mode'; // Ícone de Sol
     } else {
-        icon.textContent = 'dark_mode'; // Lua
+        icone.innerText = 'dark_mode'; // Ícone de Lua
     }
 });

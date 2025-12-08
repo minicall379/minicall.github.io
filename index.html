@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Meu Portfólio Pessoal</title>
+    <title>Meu Site Pessoal</title>
     <link rel="stylesheet" href="style.css">
     <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
 </head>
@@ -11,67 +11,67 @@
 
     <header>
         <nav>
-            <div class="logo">SeuNome.</div>
+            <div class="logo">MeuPortfólio.</div>
             <ul class="nav-links">
-                <li><a href="#sobre">Sobre</a></li>
-                <li><a href="#projetos">Projetos</a></li>
-                <li><a href="#contato">Contato</a></li>
+                <li><a href="#inicio">Início</a></li>
+                <li><a href="#sobre">Sobre Mim</a></li>
+                <li><a href="#galeria">Galeria</a></li>
             </ul>
-            <button id="theme-toggle" aria-label="Alternar Tema">
+            <button id="theme-toggle" aria-label="Mudar Tema">
                 <span class="material-icons">dark_mode</span>
             </button>
         </nav>
     </header>
 
     <main>
-        <section id="sobre" class="hero">
-            <div class="hero-text">
-                <p id="greeting">Olá,</p>
-                <h1>Eu sou <span class="highlight">Dev Criativo</span></h1>
-                <p>Desenvolvedor Web & Designer apaixonado por criar experiências digitais.</p>
-                <a href="#contato" class="btn">Entre em contato</a>
+        <section id="inicio" class="hero">
+            <div class="hero-content">
+                <p id="saudacao">Olá,</p>
+                <h1>Eu sou <span class="destaque">Seu Nome</span></h1>
+                <p>Bem-vindo ao meu espaço pessoal na web. Aqui compartilho minhas ideias e projetos.</p>
+                <a href="#sobre" class="btn">Saiba mais</a>
             </div>
-            <div class="hero-image">
-                <img src="https://placehold.co/400x400/2ecc71/white?text=Sua+Foto" alt="Foto de Perfil">
+            <div class="hero-img-container">
+                <img src="https://placehold.co/400x400/6c63ff/white?text=Sua+Foto" alt="Foto de Perfil" class="profile-pic">
             </div>
         </section>
 
-        <section id="projetos">
-            <h2>Meus Projetos</h2>
-            <div class="gallery">
-                <div class="card">
-                    <img src="https://placehold.co/600x400/3498db/white?text=Projeto+1" alt="Projeto 1">
-                    <div class="card-info">
-                        <h3>E-commerce</h3>
-                        <p>Design de interface moderna.</p>
-                    </div>
-                </div>
-                <div class="card">
-                    <img src="https://placehold.co/600x400/e74c3c/white?text=Projeto+2" alt="Projeto 2">
-                    <div class="card-info">
-                        <h3>App Mobile</h3>
-                        <p>Solução para produtividade.</p>
-                    </div>
-                </div>
-                <div class="card">
-                    <img src="https://placehold.co/600x400/f1c40f/white?text=Projeto+3" alt="Projeto 3">
-                    <div class="card-info">
-                        <h3>Dashboard</h3>
-                        <p>Análise de dados em tempo real.</p>
-                    </div>
+        <section id="sobre">
+            <h2>Sobre Mim</h2>
+            <div class="sobre-container">
+                <div class="sobre-texto">
+                    <p>
+                        Escreva aqui um breve texto sobre quem você é. Fale sobre seus hobbies, 
+                        sua profissão ou o que você estuda. Este é o lugar para mostrar sua personalidade.
+                    </p>
+                    <p>
+                        Você pode adicionar mais parágrafos para detalhar sua jornada e seus objetivos.
+                    </p>
                 </div>
             </div>
         </section>
 
-        <section id="contato">
-            <h2>Vamos conversar?</h2>
-            <p>Estou disponível para novos projetos e colaborações.</p>
-            <a href="mailto:email@exemplo.com" class="btn btn-outline">Enviar E-mail</a>
+        <section id="galeria">
+            <h2>Minha Galeria</h2>
+            <div class="grid-galeria">
+                <div class="card">
+                    <img src="https://placehold.co/600x400/2ecc71/white?text=Viagens" alt="Imagem 1">
+                    <div class="legenda">Minhas Viagens</div>
+                </div>
+                <div class="card">
+                    <img src="https://placehold.co/600x400/e74c3c/white?text=Hobbies" alt="Imagem 2">
+                    <div class="legenda">Meus Hobbies</div>
+                </div>
+                <div class="card">
+                    <img src="https://placehold.co/600x400/f1c40f/white?text=Projetos" alt="Imagem 3">
+                    <div class="legenda">Meus Projetos</div>
+                </div>
+            </div>
         </section>
     </main>
 
     <footer>
-        <p>&copy; 2024 Seu Nome. Todos os direitos reservados.</p>
+        <p>&copy; 2024 Seu Nome. Feito com HTML, CSS e JS.</p>
     </footer>
 
     <script src="script.js"></script>
